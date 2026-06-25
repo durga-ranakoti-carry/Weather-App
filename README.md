@@ -1,44 +1,44 @@
-# Weather App 🌦️
+# Weather App
 
-A real-time weather application built using HTML, CSS and JavaScript.
+A weather application that provides real-time weather information using a weather API. Users can search for any city and view temperature, humidity, wind speed, and weather conditions.
 
-## 🔗 Live Preview
-Open index.html in your browser to view the project.
+## Live Demo
+ https://durga-ranakoti-carry.github.io/Weather-App
 
-## 🛠️ Technologies Used
+## GitHub Repository
+https://github.com/durga-ranakoti-carry/Weather-App
+
+## Features
+
+- Search weather by city
+- Real-time weather updates
+- Temperature display
+- Humidity information
+- Wind speed information
+- Error handling for invalid cities
+- Responsive design
+
+## Technologies Used
+
 - HTML5
 - CSS3
 - JavaScript
-- OpenWeatherMap API
-- Boxicons
+- Weather API
 
-## ✨ Features
-- ✅ Real-time weather data using API
-- ✅ Search any city in the world
-- ✅ Dynamic weather icons
-- ✅ Temperature in Celsius
-- ✅ Humidity & Wind Speed
-- ✅ Smooth slide animations
-- ✅ Glassmorphism UI design
-- ✅ 404 error for invalid city
+## What I Learned
 
-## 📁 Project Structure
-- index.html — Main HTML file
-- style.css — All CSS styling
-- script.js — JavaScript & API logic
+- API integration
+- Fetch API
+- JSON data handling
+- Error handling
+- Dynamic DOM updates
 
-## 🚀 How to Run
-1. Download all files
-2. Keep all files in same folder
-3. Open index.html in browser
-4. Enter any city name
-5. Click search button
+## Future Improvements
 
-## 👩‍💻 Built By
+- Add weather forecast
+- Add geolocation support
+- Improve UI design
+
+## Author
+
 Durga Ranakoti
-Frontend Developer | BSc IT Student
-Dehradun, Uttarakhand
-
-## 📞 Connect With Me
-- LinkedIn: linkedin.com/in/durga-ranakoti
-- GitHub: github.com/durga-ranakoti-carry
